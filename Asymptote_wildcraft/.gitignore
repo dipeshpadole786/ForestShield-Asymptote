@@ -1,0 +1,60 @@
+# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
+# dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
+
+# local env files
+.env
+.env*.local
+
+# Python sensor backend
+backend/.venv/
+backend/data/*.csv
+**/__pycache__/
+*.py[cod]
+
+# typescript
+*.tsbuildinfo
+
+# generated native folders
+/ios
+/android
+
+# Wildcraft desktop and local inference
+desktop/node_modules/
+desktop/dist/
+desktop/dist-electron/
+desktop/dist-test/
+desktop/release/
+inference/.venv/
+inference/data/*
+!inference/data/.gitkeep
+*.pt
+models/*.pt
